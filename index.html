@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>For Alvin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,200;14..32,300;14..32,400;14..32,500;14..32,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="custom-cursor" id="cursor"></div>
+<div class="heartbeat-glow" id="heartVisual"></div>
+
+<div class="parallax-container" id="parallaxWrap">
+    <div id="stage"></div>
+    <div class="lunar-disk" id="moon"></div>
+</div>
+
+<!-- CINEMATIC INTRO -->
+<div id="cinematicIntro">
+    <video autoplay muted loop playsinline class="intro-bg-video" id="introVideo">
+        <source src="https://assets.mixkit.co/videos/preview/mixkit-stars-in-space-twinkling-1264-large.mp4" type="video/mp4">
+    </video>
+    <div class="intro-vignette"></div>
+    <div class="intro-text-container">
+        <div class="intro-line"><span class="intro-quote">✦ For my number one ✦</span></div>
+        <div class="intro-line"><span class="intro-poem">"In the silence between stars,<br>I found the echo of your heartbeat."</span></div>
+        <div class="intro-line"><span class="intro-star">♾️ HAPPY BIRTHDAY ♾️</span></div>
+        <div class="intro-line"><span class="intro-poem" style="font-size: clamp(0.9rem, 3.5vw, 1.2rem);">To my dearest, sweetest, most amazing person ever,<br>to the one and only — Alvin.</span></div>
+        <div class="intro-line"><button class="intro-btn" id="beginJourneyBtn">BEGIN VOYAGE</button></div>
+    </div>
+</div>
+
+<div id="hud">
+    <div id="p-icon">⏸</div>
+    <div id="track-name">⟡ NEBULA'S EMBRACE ⟡</div>
+</div>
+
+<div id="overlay">
+    <div class="modal-wrap">
+        <div class="modal-header">
+            <div class="modal-title" id="m-title">NEXUS</div>
+            <div class="close-x" onclick="closeM()">✕</div>
+        </div>
+        <div class="modal-content" id="m-body"></div>
+    </div>
+</div>
+
+<script src="script.js">
+   
+</script>
+</body>
+</html>
